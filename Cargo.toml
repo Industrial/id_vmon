@@ -1,6 +1,6 @@
 [package]
 name = "id_vmon"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["Industrial <tom.wieland@gmail.com>"]
 description = "A Nix build-log monitor: a live build/download tree from --log-format internal-json, a plain mode, failure summaries and build-time metrics (replaces nix-output-monitor)"
