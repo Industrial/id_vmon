@@ -26,7 +26,7 @@ id_effect_cli = "=0.13.0"
 # The stderr message family (StderrMsg, Activity, Field) the internal-json
 # stream decodes into. default.nix roots its source at rust/tools so the path
 # resolves.
-nix-store-core = { package = "id_vstore", version = "=0.1.0" }
+nix-store-core = { package = "id_vstore", version = "=0.3.0" }
 # Each `@nix {…}` line is one JSON object.
 serde_json = "1"
 # The terminal's width, for the live tree.
